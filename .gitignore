@@ -1,0 +1,23 @@
+# IDE and generated output
+Objects/
+Listings/
+*.o
+*.obj
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.crf
+*.d
+*.dep
+*.bak
+*.tmp
+*.uvguix*
+*.uvoptx
+*.ewd
+*.jlink
+*.log
+.DS_Store
+Thumbs.db
